@@ -10,12 +10,12 @@ export default function Contact() {
 
   return (
     <div>
-      <section className="relative py-16 sm:py-24 border-b border-line/60">
+      <section className="relative pt-10 pb-8 sm:pt-14 sm:pb-10 border-b border-line/60">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <p data-reveal className="reveal eyebrow">{c.pageLabel}</p>
           <h1
             data-reveal
-            className="reveal text-4xl sm:text-5xl lg:text-6xl font-bold text-text mb-6"
+            className="reveal text-4xl sm:text-5xl lg:text-6xl font-bold text-text mb-4"
             style={{ "--reveal-delay": "80ms" } as React.CSSProperties}
           >
             {c.title}
@@ -30,9 +30,9 @@ export default function Contact() {
         </div>
       </section>
 
-      <section className="relative py-16 sm:py-24">
+      <section className="relative pt-6 pb-16 sm:pt-8 sm:pb-24">
         <div className="mx-auto grid max-w-6xl gap-8 px-5 sm:px-8 lg:grid-cols-[1.2fr_0.8fr]">
-          <div data-reveal className="reveal card-surface p-8 sm:p-10">
+          <div data-reveal className="reveal card-surface contact-card p-8 sm:p-10">
             {sent ? (
               <div className="flex flex-col items-center justify-center text-center py-16">
                 <span className="flex h-16 w-16 items-center justify-center rounded-full bg-accent/15 border border-accent/30 text-accent text-2xl mb-6">
@@ -130,7 +130,7 @@ export default function Contact() {
           <div className="flex flex-col gap-6">
             <div
               data-reveal
-              className="reveal card-surface p-8"
+              className="reveal card-surface contact-card p-8"
               style={{ "--reveal-delay": "120ms" } as React.CSSProperties}
             >
               <p className="eyebrow mb-6">{c.infoTitle}</p>

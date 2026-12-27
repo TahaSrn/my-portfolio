@@ -53,20 +53,20 @@ export const content = {
       viewAll: "مشاهده همه",
       featured: [
         {
-          title: "پروژه نمونه یک",
-          category: "طراحی وب",
-          description: "یک وب‌سایت مدرن با تمرکز بر تجربه کاربری و هویت بصری منسجم.",
-          tags: ["Next.js", "UI Design"],
+          title: "تکواندو سونامی",
+          description: "وب‌سایت معرفی باشگاه تکواندو سونامی با طراحی مدرن، رابط کاربری واکنش‌گرا و تجربه‌ای روان.",
+          tags: ["Next.js", "Tailwind CSS", "Responsive Design", "TypeScript"],
+          image: "/sunami-ov.png",
+          href: "https://tsunami-front.vercel.app/",
+          repo: "https://github.com/tahaahmadi/tsunami-front",
         },
         {
           title: "پروژه نمونه دو",
-          category: "اپلیکیشن وب",
           description: "داشبورد مدیریتی با رابط کاربری تمیز و عملکرد روان.",
           tags: ["React", "Dashboard"],
         },
         {
           title: "پروژه نمونه سه",
-          category: "لندینگ پیج",
           description: "صفحه فرود معرفی محصول با طراحی مینیمال و جذاب.",
           tags: ["Landing", "Branding"],
         },
@@ -89,6 +89,8 @@ export const content = {
         {
           title: "فرانت‌اند",
           items: [
+            { name: "HTML5", icon: "html" },
+            { name: "CSS3", icon: "css" },
             { name: "JavaScript", icon: "js" },
             { name: "TypeScript", icon: "ts" },
             { name: "React", icon: "react" },
@@ -98,8 +100,6 @@ export const content = {
         {
           title: "استایل‌دهی",
           items: [
-            { name: "HTML5", icon: "html" },
-            { name: "CSS3", icon: "css" },
             { name: "Tailwind CSS", icon: "tailwind" },
             { name: "Bootstrap", icon: "bootstrap" },
             { name: "Styled Components", icon: "styled" },
@@ -156,50 +156,39 @@ export const content = {
       title: "کارهای من",
       subtitle:
         "مجموعه‌ای از پروژه‌هایی که با دقت و علاقه ساخته‌ام. هر پروژه داستانی از یک مسئله و راه‌حل آن است.",
-      all: "همه",
-      categories: ["همه", "طراحی وب", "اپلیکیشن وب", "لندینگ پیج"],
       items: [
         {
-          title: "پروژه نمونه یک",
-          category: "طراحی وب",
-          description: "یک وب‌سایت مدرن با تمرکز بر تجربه کاربری و هویت بصری منسجم.",
-          tags: ["Next.js", "UI Design"],
-          year: "۱۴۰۴",
+          title: "تکواندو سونامی",
+          description: "وب‌سایت معرفی باشگاه تکواندو سونامی با طراحی مدرن، رابط کاربری واکنش‌گرا و تجربه‌ای روان.",
+          tags: ["Next.js", "Tailwind CSS", "Responsive Design", "TypeScript"],
+          image: "/sunami-ov.png",
+          href: "https://tsunami-front.vercel.app/",
+          repo: "https://github.com/tahaahmadi/tsunami-front",
         },
         {
           title: "پروژه نمونه دو",
-          category: "اپلیکیشن وب",
           description: "داشبورد مدیریتی با رابط کاربری تمیز و عملکرد روان.",
           tags: ["React", "Dashboard"],
-          year: "۱۴۰۴",
         },
         {
           title: "پروژه نمونه سه",
-          category: "لندینگ پیج",
           description: "صفحه فرود معرفی محصول با طراحی مینیمال و جذاب.",
           tags: ["Landing", "Branding"],
-          year: "۱۴۰۳",
         },
         {
           title: "پروژه نمونه چهار",
-          category: "طراحی وب",
           description: "وب‌سایت شخصی با طراحی تاریک و جلوه‌های بصری ظریف.",
           tags: ["Portfolio", "Dark UI"],
-          year: "۱۴۰۳",
         },
         {
           title: "پروژه نمونه پنج",
-          category: "اپلیکیشن وب",
           description: "رابط کاربری یک ابزار آنلاین با تمرکز بر سادگی و سرعت.",
           tags: ["Web App", "UX"],
-          year: "۱۴۰۳",
         },
         {
           title: "پروژه نمونه شش",
-          category: "لندینگ پیج",
           description: "صفحه معرفی سرویس با ساختار تبدیل‌محور و طراحی مدرن.",
           tags: ["Marketing", "Design"],
-          year: "۱۴۰۲",
         },
       ],
     },
@@ -292,20 +281,20 @@ export const content = {
       viewAll: "View All",
       featured: [
         {
-          title: "Sample Project One",
-          category: "Web Design",
-          description: "A modern website focused on user experience and cohesive visual identity.",
-          tags: ["Next.js", "UI Design"],
+          title: "Sunami Taekwondo",
+          description: "A modern website for Sunami Taekwondo Club with a responsive interface and smooth user experience.",
+          tags: ["Next.js", "Tailwind CSS", "Responsive Design", "TypeScript"],
+          image: "/sunami-ov.png",
+          href: "https://tsunami-front.vercel.app/",
+          repo: "https://github.com/tahaahmadi/tsunami-front",
         },
         {
           title: "Sample Project Two",
-          category: "Web App",
           description: "A management dashboard with a clean interface and smooth performance.",
           tags: ["React", "Dashboard"],
         },
         {
           title: "Sample Project Three",
-          category: "Landing Page",
           description: "A product landing page with a minimal and captivating design.",
           tags: ["Landing", "Branding"],
         },
@@ -328,6 +317,8 @@ export const content = {
         {
           title: "Front-end",
           items: [
+            { name: "HTML5", icon: "html" },
+            { name: "CSS3", icon: "css" },
             { name: "JavaScript", icon: "js" },
             { name: "TypeScript", icon: "ts" },
             { name: "React", icon: "react" },
@@ -337,8 +328,6 @@ export const content = {
         {
           title: "Styling",
           items: [
-            { name: "HTML5", icon: "html" },
-            { name: "CSS3", icon: "css" },
             { name: "Tailwind CSS", icon: "tailwind" },
             { name: "Bootstrap", icon: "bootstrap" },
             { name: "Styled Components", icon: "styled" },
@@ -395,50 +384,39 @@ export const content = {
       title: "My Work",
       subtitle:
         "A collection of projects I've built with care and passion. Each one tells a story of a problem and its solution.",
-      all: "All",
-      categories: ["All", "Web Design", "Web App", "Landing Page"],
       items: [
         {
-          title: "Sample Project One",
-          category: "Web Design",
-          description: "A modern website focused on user experience and cohesive visual identity.",
-          tags: ["Next.js", "UI Design"],
-          year: "2025",
+          title: "Sunami Taekwondo",
+          description: "A modern website for Sunami Taekwondo Club with a responsive interface and smooth user experience.",
+          tags: ["Next.js", "Tailwind CSS", "Responsive Design", "TypeScript"],
+          image: "/sunami-ov.png",
+          href: "https://tsunami-front.vercel.app/",
+          repo: "https://github.com/tahaahmadi/tsunami-front",
         },
         {
           title: "Sample Project Two",
-          category: "Web App",
           description: "A management dashboard with a clean interface and smooth performance.",
           tags: ["React", "Dashboard"],
-          year: "2025",
         },
         {
           title: "Sample Project Three",
-          category: "Landing Page",
           description: "A product landing page with a minimal and captivating design.",
           tags: ["Landing", "Branding"],
-          year: "2024",
         },
         {
           title: "Sample Project Four",
-          category: "Web Design",
           description: "A personal website with a dark design and subtle visual touches.",
           tags: ["Portfolio", "Dark UI"],
-          year: "2024",
         },
         {
           title: "Sample Project Five",
-          category: "Web App",
           description: "An online tool interface focused on simplicity and speed.",
           tags: ["Web App", "UX"],
-          year: "2024",
         },
         {
           title: "Sample Project Six",
-          category: "Landing Page",
           description: "A service landing page with a conversion-focused structure and modern design.",
           tags: ["Marketing", "Design"],
-          year: "2023",
         },
       ],
     },

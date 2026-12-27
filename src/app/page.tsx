@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useLanguage } from "@/components/LanguageProvider";
+import { ProjectCard } from "@/components/ProjectCard";
 
 export default function Home() {
   const { t, lang } = useLanguage();
@@ -167,46 +168,12 @@ export default function Home() {
 
           <div className="grid gap-6 md:grid-cols-3">
             {h.featured.map((project, index) => (
-              <div
+              <ProjectCard
                 key={project.title}
-                data-reveal
-                className="reveal card-surface overflow-hidden group"
-                style={{ "--reveal-delay": `${index * 120}ms` } as React.CSSProperties}
-              >
-                <div className="relative h-52 bg-gradient-to-br from-[#1a2633] to-[#121a23] border-b border-line overflow-hidden">
-                  <div className="absolute inset-0 p-6 flex flex-col justify-between">
-                    <div className="flex items-center justify-between">
-                      <span className="text-xs text-muted">
-                        {project.category}
-                      </span>
-                      <span className="text-accent/50 font-display text-sm">
-                        0{index + 1}
-                      </span>
-                    </div>
-                    <div className="space-y-3">
-                      <div className="h-2 w-3/4 rounded-full bg-white/[0.07]" />
-                      <div className="h-2 w-1/2 rounded-full bg-white/[0.05]" />
-                      <div className="h-2 w-2/3 rounded-full bg-accent/10" />
-                    </div>
-                  </div>
-                  <div className="absolute -bottom-8 -left-8 h-32 w-32 rounded-full bg-accent/10 blur-2xl transition-transform duration-500 group-hover:scale-150" />
-                </div>
-                <div className="p-7">
-                  <h3 className="text-lg font-semibold text-text mb-2">
-                    {project.title}
-                  </h3>
-                  <p className="text-muted text-sm leading-7 mb-5">
-                    {project.description}
-                  </p>
-                  <div className="flex flex-wrap gap-2">
-                    {project.tags.map((tag) => (
-                      <span key={tag} className="tag">
-                        {tag}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-              </div>
+                project={project}
+                index={index}
+                lang={lang}
+              />
             ))}
           </div>
         </div>

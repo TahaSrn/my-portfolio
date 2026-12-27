@@ -3,13 +3,75 @@
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { useLanguage } from "./LanguageProvider";
+
+const useIsomorphicLayoutEffect =
+  typeof window !== "undefined" ? useLayoutEffect : useEffect;
 
 export function Header() {
   const { lang, setLang, t } = useLanguage();
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
+  const [bubble, setBubble] = useState({ left: 0, width: 0 });
+  const [measured, setMeasured] = useState(false);
+  const [nudge, setNudge] = useState({ x: 0, y: 0, rot: 0 });
+  const [jellyKey, setJellyKey] = useState(0);
+  const navRef = useRef<HTMLElement>(null);
+  const prevPath = useRef(pathname);
+
+  const activeIndex = Math.max(
+    0,
+    t.nav.findIndex((item) => pathname === item.href),
+  );
+
+  useIsomorphicLayoutEffect(() => {
+    const update = () => {
+      const nav = navRef.current;
+      const item = nav?.querySelector<HTMLElement>(
+        `[data-nav-index="${activeIndex}"]`,
+      );
+      if (!nav || !item) return;
+      const navRect = nav.getBoundingClientRect();
+      const itemRect = item.getBoundingClientRect();
+      setBubble({
+        left: itemRect.left - navRect.left,
+        width: itemRect.width,
+      });
+    };
+
+    update();
+    const frame = requestAnimationFrame(() => {
+      update();
+      setMeasured(true);
+    });
+    const observer = new ResizeObserver(update);
+    if (navRef.current) observer.observe(navRef.current);
+    window.addEventListener("resize", update);
+    document.fonts?.ready.then(update);
+    return () => {
+      cancelAnimationFrame(frame);
+      observer.disconnect();
+      window.removeEventListener("resize", update);
+    };
+  }, [activeIndex, lang, pathname]);
+
+  useEffect(() => {
+    if (prevPath.current === pathname) return;
+    prevPath.current = pathname;
+    const timer = setTimeout(() => setJellyKey((value) => value + 1), 500);
+    return () => clearTimeout(timer);
+  }, [pathname]);
+
+  const handleNavMouseMove = (event: React.MouseEvent<HTMLElement>) => {
+    const rect = event.currentTarget.getBoundingClientRect();
+    const bubbleCenter = bubble.left + bubble.width / 2;
+    const dx = event.clientX - rect.left - bubbleCenter;
+    const dy = event.clientY - (rect.top + rect.height / 2);
+    const x = Math.max(-14, Math.min(14, dx * 0.09));
+    const y = Math.max(-4, Math.min(4, dy * 0.14));
+    setNudge({ x, y, rot: x * 0.25 });
+  };
 
   return (
     <>
@@ -30,23 +92,41 @@ export function Header() {
             />
           </Link>
 
-          <nav className="hidden md:flex items-center gap-2.5">
-            {t.nav.map((item) => {
+          <nav
+            ref={navRef}
+            onMouseMove={handleNavMouseMove}
+            onMouseLeave={() => setNudge({ x: 0, y: 0, rot: 0 })}
+            className="nav-dock hidden md:flex items-center gap-1"
+          >
+            <span
+              className={`nav-bubble-track ${measured ? "is-ready" : ""}`}
+              style={{
+                left: bubble.left,
+                width: bubble.width,
+                opacity: measured ? 1 : 0,
+                transform: `translate3d(${nudge.x}px, ${nudge.y}px, 0) rotate(${nudge.rot}deg)`,
+              }}
+            >
+              <span
+                key={jellyKey}
+                className={`nav-bubble-body ${
+                  jellyKey > 0 ? "is-wobbling" : ""
+                }`}
+              >
+                <span className="nav-bubble-shine" />
+                <span className="nav-bubble-glint" />
+              </span>
+            </span>
+            {t.nav.map((item, index) => {
               const active = pathname === item.href;
               return (
                 <Link
                   key={item.href}
                   href={item.href}
-                  className={`glass-nav-item flex items-center gap-2 px-5 py-2.5 rounded-full text-[15px] ${
-                    active
-                      ? "glass-nav-active text-accent font-medium"
-                      : "text-muted hover:text-text"
-                  }`}
+                  data-nav-index={index}
+                  className={`nav-link ${active ? "is-active" : ""}`}
                 >
-                  {active && (
-                    <span className="relative z-10 h-1.5 w-1.5 rounded-full bg-accent shadow-[0_0_10px_rgba(126,230,198,0.9)]" />
-                  )}
-                  <span className="relative z-10">{item.label}</span>
+                  {item.label}
                 </Link>
               );
             })}
