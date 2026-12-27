@@ -85,32 +85,52 @@ export const content = {
         "مسیر من ترکیبی از کنجکاوی، یادگیری مداوم و عشق به ساختن است. از طراحی رابط‌های کاربری گرفته تا پیاده‌سازی آن‌ها با کد تمیز، همیشه دنبال ایجاد راه‌حل‌هایی هستم که هم زیبا باشند و هم موثر.",
       skillsTitle: "مهارت‌ها و ابزارها",
       skillsSubtitle: "تکنولوژی‌هایی که با آن‌ها کار می‌کنم",
-      skills: [
-        "HTML & CSS",
-        "JavaScript",
-        "TypeScript",
-        "React",
-        "Next.js",
-        "Tailwind CSS",
-        "UI/UX Design",
-        "Figma",
-        "Git",
-        "Responsive Design",
+      skillGroups: [
+        {
+          title: "فرانت‌اند",
+          items: [
+            { name: "JavaScript", icon: "js" },
+            { name: "TypeScript", icon: "ts" },
+            { name: "React", icon: "react" },
+            { name: "Next.js", icon: "next" },
+          ],
+        },
+        {
+          title: "استایل‌دهی",
+          items: [
+            { name: "HTML5", icon: "html" },
+            { name: "CSS3", icon: "css" },
+            { name: "Tailwind CSS", icon: "tailwind" },
+            { name: "Bootstrap", icon: "bootstrap" },
+            { name: "Styled Components", icon: "styled" },
+            { name: "CSS Modules", icon: "modules" },
+            { name: "Vanilla CSS", icon: "vanilla" },
+          ],
+        },
+        {
+          title: "ابزارها",
+          items: [
+            { name: "Git", icon: "git" },
+            { name: "Figma", icon: "figma" },
+            { name: "Responsive Design", icon: "responsive" },
+          ],
+        },
       ],
+      timelineLabel: "مسیر حرفه‌ای",
       timelineTitle: "مسیر من",
       timeline: [
         {
-          year: "۱۴۰۲",
+          year: "۱۴۰۳",
           title: "شروع مسیر حرفه‌ای",
           description: "آغاز یادگیری جدی توسعه وب و ساخت اولین پروژه‌ها.",
         },
         {
-          year: "۱۴۰۳",
+          year: "۱۴۰۴",
           title: "رشد و تجربه",
           description: "کار روی پروژه‌های متنوع و عمیق‌تر شدن در فرانت‌اند.",
         },
         {
-          year: "۱۴۰۴",
+          year: "۱۴۰۵",
           title: "تمرکز بر کیفیت",
           description: "ساخت تجربه‌های دیجیتال خوش‌ساخت با استانداردهای بالاتر.",
         },
@@ -210,6 +230,14 @@ export const content = {
       tagline: "ساخته‌شده با دقت و علاقه.",
       rights: "تمام حقوق محفوظ است.",
       madeWith: "طراحی و توسعه توسط طاها احمدی",
+      location: "مازندران، شهر نور",
+      phone: "۰۹۱۲۰۰۰۰۰۰۰",
+      phoneHref: "+989120000000",
+      socials: [
+        { label: "تلگرام", href: "https://t.me/tahaahmadi" },
+        { label: "گیت‌هاب", href: "https://github.com/tahaahmadi" },
+        { label: "لینکدین", href: "https://linkedin.com/in/tahaahmadi" },
+      ],
     },
   },
   en: {
@@ -296,32 +324,52 @@ export const content = {
         "My journey is a mix of curiosity, continuous learning, and a love for building. From designing interfaces to implementing them with clean code, I'm always looking for solutions that are both beautiful and effective.",
       skillsTitle: "Skills & Tools",
       skillsSubtitle: "Technologies I work with",
-      skills: [
-        "HTML & CSS",
-        "JavaScript",
-        "TypeScript",
-        "React",
-        "Next.js",
-        "Tailwind CSS",
-        "UI/UX Design",
-        "Figma",
-        "Git",
-        "Responsive Design",
+      skillGroups: [
+        {
+          title: "Front-end",
+          items: [
+            { name: "JavaScript", icon: "js" },
+            { name: "TypeScript", icon: "ts" },
+            { name: "React", icon: "react" },
+            { name: "Next.js", icon: "next" },
+          ],
+        },
+        {
+          title: "Styling",
+          items: [
+            { name: "HTML5", icon: "html" },
+            { name: "CSS3", icon: "css" },
+            { name: "Tailwind CSS", icon: "tailwind" },
+            { name: "Bootstrap", icon: "bootstrap" },
+            { name: "Styled Components", icon: "styled" },
+            { name: "CSS Modules", icon: "modules" },
+            { name: "Vanilla CSS", icon: "vanilla" },
+          ],
+        },
+        {
+          title: "Tools",
+          items: [
+            { name: "Git", icon: "git" },
+            { name: "Figma", icon: "figma" },
+            { name: "Responsive Design", icon: "responsive" },
+          ],
+        },
       ],
+      timelineLabel: "Career Path",
       timelineTitle: "My Journey",
       timeline: [
         {
-          year: "2023",
+          year: "2024",
           title: "The Beginning",
           description: "Started seriously learning web development and building my first projects.",
         },
         {
-          year: "2024",
+          year: "2025",
           title: "Growth & Experience",
           description: "Worked on diverse projects and deepened my front-end expertise.",
         },
         {
-          year: "2025",
+          year: "2026",
           title: "Focus on Quality",
           description: "Crafting polished digital experiences with higher standards.",
         },
@@ -421,6 +469,14 @@ export const content = {
       tagline: "Crafted with care and passion.",
       rights: "All rights reserved.",
       madeWith: "Designed & built by Taha Ahmadi",
+      location: "Noor, Mazandaran, Iran",
+      phone: "+98 912 000 0000",
+      phoneHref: "+989120000000",
+      socials: [
+        { label: "Telegram", href: "https://t.me/tahaahmadi" },
+        { label: "GitHub", href: "https://github.com/tahaahmadi" },
+        { label: "LinkedIn", href: "https://linkedin.com/in/tahaahmadi" },
+      ],
     },
   },
 } as const;

@@ -161,35 +161,13 @@ html[dir="ltr"] .eyebrow {
   z-index: 2;
 }
 
-.card-surface::after {
-  content: "";
-  position: absolute;
-  inset: -2px;
-  border-radius: inherit;
-  background: conic-gradient(
-    from var(--glow-angle),
-    transparent 0deg,
-    transparent 210deg,
-    rgba(126, 230, 198, 0.35) 275deg,
-    transparent 360deg
-  );
-  filter: blur(14px);
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 0.4s ease;
-  z-index: -1;
-}
-
 .card-surface:hover {
   transform: translateY(-6px) scale(1.025);
-  border-color: rgba(126, 230, 198, 0.25);
-  box-shadow:
-    0 26px 70px rgba(0, 0, 0, 0.35),
-    0 0 34px rgba(126, 230, 198, 0.1);
+  border-color: rgba(126, 230, 198, 0.18);
+  box-shadow: 0 26px 70px rgba(0, 0, 0, 0.35);
 }
 
-.card-surface:hover::before,
-.card-surface:hover::after {
+.card-surface:hover::before {
   opacity: 1;
   animation: borderSpin 2.8s linear infinite;
 }
