@@ -167,6 +167,7 @@ export const content = {
       title: "کارهای من",
       subtitle:
         "مجموعه‌ای از پروژه‌هایی که با دقت و علاقه ساخته‌ام. هر پروژه داستانی از یک مسئله و راه‌حل آن است.",
+      githubMore: "پروژه های بیشتر در گیت هاب",
       items: [
         {
           title: "تکواندو سونامی",
@@ -423,6 +424,7 @@ export const content = {
       title: "My Work",
       subtitle:
         "A collection of projects I've built with care and passion. Each one tells a story of a problem and its solution.",
+      githubMore: "More projects on my GitHub",
       items: [
         {
           title: "Sunami Taekwondo",
