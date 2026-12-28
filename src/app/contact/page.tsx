@@ -40,7 +40,7 @@ export default function Contact() {
             <div className="card-surface contact-card p-8 sm:p-10">
               {sent ? (
                 <div className="flex flex-col items-center justify-center text-center py-16">
-                  <span className="flex h-16 w-16 items-center justify-center rounded-full bg-accent/15 border border-accent/30 text-accent text-2xl mb-6">
+                  <span className="flex h-16 w-16 items-center justify-center rounded-full bg-accent-2/15 border border-accent-2/40 text-accent-2 text-2xl mb-6 shadow-[0_0_0_6px_var(--gold-soft),0_0_28px_var(--gold-glow)]">
                     ✓
                   </span>
                   <h2 className="text-2xl font-semibold text-text mb-3">
@@ -132,11 +132,11 @@ export default function Contact() {
               )}
             </div>
 
-            <div className="relative overflow-hidden rounded-[24px] border border-accent/25 bg-gradient-to-br from-accent/[0.11] via-[#16222d] to-bg-soft p-6 sm:p-7">
-              <div className="pointer-events-none absolute -bottom-12 -end-12 h-48 w-48 rounded-full bg-accent/10 blur-2xl" />
-              <div className="pointer-events-none absolute -top-12 -start-12 h-36 w-36 rounded-full bg-accent-2/[0.08] blur-2xl" />
-              <span className="relative inline-flex items-center gap-2 text-accent text-sm font-semibold mb-4">
-                <span className="h-2 w-2 rounded-full bg-accent shadow-[0_0_0_6px_rgba(126,230,198,0.12)]" />
+            <div className="relative overflow-hidden rounded-[24px] border border-accent-2/35 bg-gradient-to-br from-accent-2/[0.12] via-[#16222d] to-bg-soft p-6 sm:p-7 shadow-[0_0_44px_var(--gold-soft)]">
+              <div className="pointer-events-none absolute -bottom-12 -end-12 h-48 w-48 rounded-full bg-accent-2/15 blur-2xl" />
+              <div className="pointer-events-none absolute -top-12 -start-12 h-36 w-36 rounded-full bg-accent/[0.08] blur-2xl" />
+              <span className="relative inline-flex items-center gap-2 text-accent-2 text-sm font-semibold mb-4">
+                <span className="h-2 w-2 rounded-full bg-accent-2 shadow-[0_0_0_6px_var(--gold-soft)]" />
                 {c.noteTitle}
               </span>
               <p className="relative text-muted leading-7 text-sm">{c.note}</p>

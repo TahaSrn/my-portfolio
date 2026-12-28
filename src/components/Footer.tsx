@@ -40,9 +40,9 @@ export function Footer() {
   return (
     <footer className="relative border-t border-line/70 bg-[#090e14] overflow-hidden">
       <div className="pointer-events-none absolute inset-0">
-        <div className="absolute top-0 left-1/2 h-px w-[70%] -translate-x-1/2 bg-gradient-to-r from-transparent via-accent/50 to-transparent shadow-[0_0_18px_rgba(126,230,198,0.35)]" />
-        <div className="absolute -top-20 start-[8%] h-48 w-48 rounded-full bg-accent/[0.07] blur-3xl" />
-        <div className="absolute -top-16 end-[8%] h-44 w-44 rounded-full bg-accent-2/[0.05] blur-3xl" />
+        <div className="absolute top-0 left-1/2 h-px w-[70%] -translate-x-1/2 bg-gradient-to-r from-transparent via-accent-2/70 to-transparent shadow-[0_0_18px_var(--gold-glow)]" />
+        <div className="absolute -top-20 start-[8%] h-48 w-48 rounded-full bg-accent/[0.06] blur-3xl" />
+        <div className="absolute -top-16 end-[8%] h-44 w-44 rounded-full bg-accent-2/[0.12] blur-3xl" />
       </div>
 
       <div className="relative mx-auto max-w-6xl px-5 sm:px-8 pt-8 pb-6">
@@ -50,7 +50,7 @@ export function Footer() {
           <div className="flex flex-wrap items-center gap-x-4 gap-y-3">
             <Link
               href="/"
-              className="group inline-flex shrink-0 items-center rounded-2xl border border-white/[0.08] bg-white/[0.03] px-3 py-2 transition-colors duration-300 hover:border-accent/35 hover:bg-accent/[0.06]"
+              className="group inline-flex shrink-0 items-center rounded-2xl border border-white/[0.08] bg-white/[0.03] px-3 py-2 transition-colors duration-300 hover:border-accent-2/45 hover:bg-accent-2/[0.08]"
             >
               <Image
                 src="/logo-taha.png"
@@ -93,7 +93,7 @@ export function Footer() {
               href={`tel:${t.footer.phoneHref}`}
               className="inline-flex items-center gap-2 hover:text-text transition-colors duration-200"
             >
-              <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-white/[0.08] bg-white/[0.04] text-accent/85">
+              <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-white/[0.08] bg-white/[0.04] text-accent-2/90">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className="h-3.5 w-3.5">
                   <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.08 4.16 2 2 0 0 1 3.06 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L7.09 10a16 16 0 0 0 6.91 6.91l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 17.92Z" />
                 </svg>
@@ -102,7 +102,7 @@ export function Footer() {
             </a>
 
             <span className="inline-flex items-center gap-2">
-              <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-white/[0.08] bg-white/[0.04] text-accent/85">
+              <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-white/[0.08] bg-white/[0.04] text-accent-2/90">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className="h-3.5 w-3.5">
                   <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
                   <circle cx="12" cy="10" r="3" />
@@ -115,7 +115,7 @@ export function Footer() {
               href={`mailto:${t.footer.email}`}
               className="inline-flex items-center gap-2 hover:text-text transition-colors duration-200"
             >
-              <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-white/[0.08] bg-white/[0.04] text-accent/85">
+              <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-white/[0.08] bg-white/[0.04] text-accent-2/90">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className="h-3.5 w-3.5">
                   <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
                   <rect x="2" y="4" width="20" height="16" rx="2" />

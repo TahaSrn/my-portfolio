@@ -135,7 +135,7 @@ export function Header() {
       <header className="glass-header fixed top-0 inset-x-0 z-50 overflow-hidden">
         <div className="pointer-events-none absolute inset-0">
           <span className="absolute -top-16 end-[15%] h-40 w-40 rounded-full bg-accent/[0.09] blur-3xl" />
-          <span className="absolute -top-20 start-[25%] h-36 w-36 rounded-full bg-accent-2/[0.07] blur-3xl" />
+          <span className="absolute -top-20 start-[25%] h-36 w-36 rounded-full bg-accent-2/[0.14] blur-3xl" />
         </div>
         <div className="relative mx-auto flex h-[68px] max-w-6xl items-center justify-between px-5 sm:px-8 lg:h-24">
           <Link
@@ -236,7 +236,7 @@ export function Header() {
               <button
                 onClick={() => setOpen((v) => !v)}
                 className={`glass-pill relative flex h-9 w-9 items-center justify-center rounded-xl text-text transition-all duration-300 sm:h-10 sm:w-10 ${
-                  open ? "border-accent/40 text-accent shadow-[0_0_24px_rgba(126,230,198,0.18)]" : ""
+                  open ? "border-accent-2/45 text-accent-2 shadow-[0_0_24px_var(--gold-glow)]" : ""
                 }`}
                 aria-label="Menu"
                 aria-expanded={open}
@@ -271,8 +271,8 @@ export function Header() {
         <div className="mobile-glass-backdrop" onClick={() => setOpen(false)} />
         <div className="mobile-glass-sheet">
           <div className="mobile-glass-sheen" />
-          <div className="mobile-glass-orb h-64 w-64 bg-accent/25 top-[-60px] end-[-60px]" />
-          <div className="mobile-glass-orb h-56 w-56 bg-accent-2/20 bottom-[8%] start-[-60px]" />
+          <div className="mobile-glass-orb h-64 w-64 bg-accent/[0.18] top-[-60px] end-[-60px]" />
+          <div className="mobile-glass-orb h-56 w-56 bg-accent-2/[0.3] bottom-[8%] start-[-60px]" />
 
           <div className="relative flex h-full flex-col px-6 pt-20 pb-10 overflow-y-auto">
             <div
@@ -280,10 +280,9 @@ export function Header() {
               style={{ "--i": 0 } as React.CSSProperties}
             >
               <div>
-                <p className="text-accent text-xl font-bold mb-1">{t.name}</p>
+                <p className="text-accent-2 text-xl font-bold mb-1">{t.name}</p>
                 <p className="text-muted text-sm">{t.role}</p>
               </div>
-              <ThemeToggle className="h-10 w-10 shrink-0 rounded-2xl" />
             </div>
 
             <div className="divider-line my-7" />
@@ -299,8 +298,8 @@ export function Header() {
                     style={{ "--i": index + 1 } as React.CSSProperties}
                     className={`mobile-glass-link group flex items-center gap-4 rounded-2xl px-5 py-4 border backdrop-blur-md ${
                       active
-                        ? "glass-nav-active text-accent"
-                        : "bg-white/[0.05] border-white/[0.09] text-text hover:bg-white/[0.09] hover:border-accent/30"
+                        ? "glass-nav-active text-accent-2"
+                        : "bg-white/[0.05] border-white/[0.09] text-text hover:bg-white/[0.09] hover:border-accent-2/35"
                     }`}
                   >
                     <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-white/[0.08] bg-white/[0.06]">
@@ -316,7 +315,7 @@ export function Header() {
                       strokeWidth="2"
                       strokeLinecap="round"
                       strokeLinejoin="round"
-                      className={`text-accent/60 transition-transform duration-300 group-hover:translate-x-1 ${
+                      className={`text-accent-2/70 transition-transform duration-300 group-hover:translate-x-1 ${
                         lang === "fa" ? "rotate-180 group-hover:-translate-x-1" : ""
                       }`}
                     >

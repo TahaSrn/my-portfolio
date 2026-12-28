@@ -32,9 +32,9 @@ export default function About() {
               style={{ "--reveal-delay": "160ms" } as React.CSSProperties}
             >
               <div className="relative mx-auto w-full max-w-[420px] aspect-[4/5]">
-                <div className="absolute -inset-4 rounded-[34px] bg-gradient-to-br from-accent/10 via-transparent to-accent-2/10 blur-2xl" />
-                <div className="absolute inset-0 rounded-[32px] border border-accent/20 rotate-[-3deg]" />
-                <div className="relative h-full w-full overflow-hidden rounded-[32px] border border-line-light/60 shadow-[0_24px_80px_rgba(0,0,0,0.45)]">
+                <div className="absolute -inset-4 rounded-[34px] bg-gradient-to-br from-accent-2/25 via-transparent to-accent-2/15 blur-2xl" />
+                <div className="absolute inset-0 rounded-[32px] border border-accent-2/35 rotate-[-3deg]" />
+                <div className="relative h-full w-full overflow-hidden rounded-[32px] border border-accent-2/30 shadow-[0_24px_80px_rgba(0,0,0,0.45),0_0_50px_var(--gold-soft)]">
                   <Image
                     src="/d-taha.png"
                     alt={t.name}
@@ -61,7 +61,7 @@ export default function About() {
               <div key={group.title} data-reveal className="reveal" style={{ "--reveal-delay": `${groupIndex * 100}ms` } as React.CSSProperties}>
                 <div className="flex items-center gap-4 mb-5">
                   <h3 className="text-lg sm:text-xl font-semibold text-text whitespace-nowrap">{group.title}</h3>
-                  <div className="h-px flex-1 bg-gradient-to-r from-accent/35 via-line to-transparent" />
+                  <div className="h-px flex-1 bg-gradient-to-r from-accent-2/45 via-line to-transparent" />
                 </div>
                 <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
                   {group.items.map((skill, index) => {
@@ -117,7 +117,7 @@ export default function About() {
             <h2 className="section-title text-text">{a.timelineTitle}</h2>
           </div>
           <div className="relative">
-            <div className="absolute top-0 bottom-0 start-6 md:start-1/2 w-px bg-gradient-to-b from-accent/50 via-line-light to-transparent" />
+            <div className="absolute top-0 bottom-0 start-6 md:start-1/2 w-px bg-gradient-to-b from-accent-2/60 via-accent-2/20 to-transparent" />
             <div className="space-y-8">
               {a.timeline.map((item, index) => (
                 <div
@@ -130,7 +130,7 @@ export default function About() {
                 >
                   <div className="hidden md:block md:w-1/2" />
                   <div className="absolute start-6 md:start-1/2 top-8 -translate-x-1/2 rtl:translate-x-1/2 z-10">
-                    <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[#0f1720] border border-accent/40 text-accent shadow-[0_0_0_6px_rgba(126,230,198,0.08),0_0_24px_rgba(126,230,198,0.18)]">
+                    <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[#0f1720] border border-accent-2/50 text-accent-2 shadow-[0_0_0_6px_var(--gold-soft),0_0_26px_var(--gold-glow)]">
                       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" className="h-5 w-5">
                         <path d="M12 3v18" />
                         <path d="m7 8 5-5 5 5" />
@@ -139,14 +139,14 @@ export default function About() {
                     </span>
                   </div>
                   <div className="md:w-1/2 ps-20 md:ps-0">
-                    <div className="group relative overflow-hidden rounded-[28px] border border-white/[0.09] bg-gradient-to-br from-[#16212d] to-[#101820] p-7 transition-all duration-400 hover:-translate-y-1.5 hover:border-accent/25">
-                      <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-accent/50 to-transparent" />
-                      <div className="absolute -top-16 end-0 h-32 w-32 rounded-full bg-accent/[0.08] blur-2xl transition-transform duration-500 group-hover:scale-150" />
+                    <div className="group relative overflow-hidden rounded-[28px] border border-white/[0.09] bg-gradient-to-br from-[#16212d] to-[#101820] p-7 transition-all duration-400 hover:-translate-y-1.5 hover:border-accent-2/35">
+                      <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-accent-2/60 to-transparent" />
+                      <div className="absolute -top-16 end-0 h-32 w-32 rounded-full bg-accent-2/[0.12] blur-2xl transition-transform duration-500 group-hover:scale-150" />
                       <div className="relative flex items-start justify-between gap-4 mb-5">
-                        <span className="inline-flex items-center rounded-full border border-accent/25 bg-accent/[0.08] px-4 py-1.5 text-sm font-semibold text-accent">
+                        <span className="inline-flex items-center rounded-full border border-accent-2/40 bg-accent-2/[0.1] px-4 py-1.5 text-sm font-semibold text-accent-2 shadow-[0_0_18px_var(--gold-soft)]">
                           {item.year}
                         </span>
-                        <span className="font-display text-4xl font-bold text-white/[0.06] leading-none">
+                        <span className="font-display text-4xl font-bold text-accent-2/40 leading-none">
                           0{index + 1}
                         </span>
                       </div>
@@ -175,7 +175,7 @@ export default function About() {
                 className="reveal card-surface p-8"
                 style={{ "--reveal-delay": `${index * 120}ms` } as React.CSSProperties}
               >
-                <span className="font-display text-4xl font-bold text-accent/25 block mb-5">
+                <span className="gold-text font-display text-4xl font-bold block mb-5 opacity-80">
                   0{index + 1}
                 </span>
                 <h3 className="text-lg font-semibold text-text mb-3">{value.title}</h3>

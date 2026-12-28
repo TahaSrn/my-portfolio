@@ -16,9 +16,9 @@ export default function Home() {
           <div className="relative z-10">
             <div
               data-reveal
-              className="reveal inline-flex items-center gap-2 rounded-full border border-accent/25 bg-accent/[0.07] px-4 py-2 text-sm text-accent mb-8"
+              className="reveal inline-flex items-center gap-2 rounded-full border border-accent-2/40 bg-accent-2/[0.09] px-4 py-2 text-sm text-accent-2 mb-8 shadow-[inset_0_1px_0_rgba(255,255,255,0.08),0_0_24px_var(--gold-soft)]"
             >
-              <span className="h-2 w-2 rounded-full bg-accent shadow-[0_0_0_6px_rgba(126,230,198,0.12)]" />
+              <span className="h-2 w-2 rounded-full bg-accent-2 shadow-[0_0_0_6px_var(--gold-soft)]" />
               {h.badge}
             </div>
 
@@ -35,7 +35,7 @@ export default function Home() {
               className="reveal text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.15] tracking-tight mb-6"
               style={{ "--reveal-delay": "150ms" } as React.CSSProperties}
             >
-              <span className="text-accent">{h.titleHighlight}</span>
+              <span className="gold-text">{h.titleHighlight}</span>
               <span className="text-text">{h.titleLine2}</span>
             </h1>
 
@@ -81,10 +81,10 @@ export default function Home() {
               className="reveal relative w-full max-w-[560px] aspect-square"
               style={{ "--reveal-delay": "180ms" } as React.CSSProperties}
             >
-              <div className="absolute inset-0 rounded-[36px] border border-accent/25 rotate-[-4deg] scale-[0.97]" />
-              <div className="absolute -top-10 -right-10 h-48 w-48 rounded-full bg-accent/15 blur-3xl" />
+              <div className="absolute inset-0 rounded-[36px] border border-accent-2/40 rotate-[-4deg] scale-[0.97]" />
+              <div className="absolute -top-10 -right-10 h-48 w-48 rounded-full bg-accent-2/25 blur-3xl" />
               <div className="absolute -bottom-10 -left-10 h-48 w-48 rounded-full bg-accent-2/15 blur-3xl" />
-              <div className="relative h-full w-full overflow-hidden rounded-[36px] border border-line-light/60 shadow-[0_24px_80px_rgba(0,0,0,0.45)]">
+              <div className="relative h-full w-full overflow-hidden rounded-[36px] border border-accent-2/35 shadow-[0_24px_80px_rgba(0,0,0,0.45),0_0_50px_var(--gold-soft)]">
                 <Image
                   src="/f-taha.png"
                   alt={t.name}
@@ -115,10 +115,10 @@ export default function Home() {
                 style={{ "--reveal-delay": `${index * 120}ms` } as React.CSSProperties}
               >
                 <div className="flex items-center justify-between mb-8">
-                  <span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-accent/10 border border-accent/20 text-accent text-2xl">
+                  <span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-accent-2/10 border border-accent-2/30 text-accent-2 text-2xl shadow-[inset_0_1px_0_rgba(255,255,255,0.08),0_0_22px_var(--gold-soft)]">
                     {service.icon}
                   </span>
-                  <span className="text-muted/40 font-display text-sm">
+                  <span className="text-accent-2/50 font-display text-sm">
                     0{index + 1}
                   </span>
                 </div>
@@ -146,7 +146,7 @@ export default function Home() {
             </div>
             <Link
               href="/projects"
-              className="inline-flex items-center gap-2 text-accent hover:text-[#a5f0d8] transition-colors font-medium shrink-0"
+              className="gold-link inline-flex items-center gap-2 font-medium shrink-0"
             >
               {h.viewAll}
               <svg
@@ -183,10 +183,10 @@ export default function Home() {
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <div
             data-reveal
-            className="reveal relative overflow-hidden rounded-[32px] border border-line bg-gradient-to-br from-[#16212d] via-[#121a23] to-[#111a1a] p-10 sm:p-14 lg:p-16"
+            className="reveal relative overflow-hidden rounded-[32px] border border-accent-2/25 bg-gradient-to-br from-[#16212d] via-[#121a23] to-[#111a1a] p-10 sm:p-14 lg:p-16 shadow-[0_0_60px_var(--gold-soft)]"
           >
-            <div className="absolute top-0 right-0 h-64 w-64 rounded-full bg-accent/10 blur-3xl" />
-            <div className="absolute bottom-0 left-0 h-48 w-48 rounded-full bg-accent-2/10 blur-3xl" />
+            <div className="absolute top-0 right-0 h-64 w-64 rounded-full bg-accent-2/20 blur-3xl" />
+            <div className="absolute bottom-0 left-0 h-48 w-48 rounded-full bg-accent/10 blur-3xl" />
             <div className="relative max-w-2xl">
               <p className="eyebrow">{t.contact.pageLabel}</p>
               <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-text leading-tight mb-5">
