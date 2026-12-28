@@ -54,21 +54,29 @@ export const content = {
       featured: [
         {
           title: "تکواندو سونامی",
-          description: "وب‌سایت معرفی باشگاه تکواندو سونامی با طراحی مدرن، رابط کاربری واکنش‌گرا و تجربه‌ای روان.",
+          description:
+            "طراحی و توسعه وب‌سایت باشگاه تکواندو سونامی برای معرفی مجموعه و دوره‌های آموزشی با رابط کاربری مدرن و طراحی واکنش‌گرا.",
           tags: ["Next.js", "Tailwind CSS", "Responsive Design", "TypeScript"],
           image: "/sunami-ov.png",
           href: "https://tsunami-front.vercel.app/",
           repo: "https://github.com/TahaSrn/tsunami-front",
         },
         {
-          title: "پروژه نمونه دو",
-          description: "داشبورد مدیریتی با رابط کاربری تمیز و عملکرد روان.",
-          tags: ["React", "Dashboard"],
+          title: "داده نگار اقتصاد",
+          description:
+            "توسعه وب‌سایت معرفی و فروش محصولات داده نگار اقتصاد با تمرکز بر نمایش حرفه‌ای محصولات و تجربه کاربری ساده و روان.",
+          tags: ["Next.js", "Tailwind CSS", "Responsive Design", "TypeScript"],
+          image: "/dadeh-ov.png",
+          href: "https://staging.dadehnegar.daraei.vip/",
         },
         {
-          title: "پروژه نمونه سه",
-          description: "صفحه فرود معرفی محصول با طراحی مینیمال و جذاب.",
-          tags: ["Landing", "Branding"],
+          title: "فروشگاه اینترنتی Taha Wear",
+          description:
+            "طراحی فروشگاه اینترنتی پوشاک همراه با دسته‌بندی محصولات، منوی اختصاصی و وبلاگ با رابط کاربری جذاب و واکنش‌گرا.",
+          tags: ["React", "Tailwind CSS", "Responsive Design", "JavaScript"],
+          image: "/wear-ov.png",
+          href: "https://taha-wear-co.vercel.app/",
+          repo: "https://github.com/TahaSrn/taha-wear-co",
         },
       ],
       ctaTitle: "بیایید چیزی فوق‌العاده بسازیم",
@@ -132,7 +140,8 @@ export const content = {
         {
           year: "۱۴۰۵",
           title: "تمرکز بر کیفیت",
-          description: "ساخت تجربه‌های دیجیتال خوش‌ساخت با استانداردهای بالاتر.",
+          description:
+            "ساخت تجربه‌های دیجیتال خوش‌ساخت با استانداردهای بالاتر.",
         },
       ],
       valuesTitle: "ارزش‌های کاری من",
@@ -143,11 +152,13 @@ export const content = {
         },
         {
           title: "یادگیری مداوم",
-          description: "دنیای وب همیشه در حال تغییر است و من همراه آن رشد می‌کنم.",
+          description:
+            "دنیای وب همیشه در حال تغییر است و من همراه آن رشد می‌کنم.",
         },
         {
           title: "سادگی و وضوح",
-          description: "بهترین راه‌حل‌ها معمولا ساده‌ترین و شفاف‌ترین آن‌ها هستند.",
+          description:
+            "بهترین راه‌حل‌ها معمولا ساده‌ترین و شفاف‌ترین آن‌ها هستند.",
         },
       ],
     },
@@ -159,36 +170,56 @@ export const content = {
       items: [
         {
           title: "تکواندو سونامی",
-          description: "وب‌سایت معرفی باشگاه تکواندو سونامی با طراحی مدرن، رابط کاربری واکنش‌گرا و تجربه‌ای روان.",
+          description:
+            "طراحی و توسعه وب‌سایت باشگاه تکواندو سونامی برای معرفی مجموعه و دوره‌های آموزشی با رابط کاربری مدرن و طراحی واکنش‌گرا.",
           tags: ["Next.js", "Tailwind CSS", "Responsive Design", "TypeScript"],
           image: "/sunami-ov.png",
           href: "https://tsunami-front.vercel.app/",
           repo: "https://github.com/TahaSrn/tsunami-front",
         },
         {
-          title: "پروژه نمونه دو",
-          description: "داشبورد مدیریتی با رابط کاربری تمیز و عملکرد روان.",
-          tags: ["React", "Dashboard"],
+          title: "داده نگار اقتصاد",
+          description:
+            "توسعه وب‌سایت معرفی و فروش محصولات داده نگار اقتصاد با تمرکز بر نمایش حرفه‌ای محصولات و تجربه کاربری ساده و روان.",
+          tags: ["Next.js", "Tailwind CSS", "Responsive Design", "TypeScript"],
+          image: "/dadeh-ov.png",
+          href: "https://staging.dadehnegar.daraei.vip/",
         },
         {
-          title: "پروژه نمونه سه",
-          description: "صفحه فرود معرفی محصول با طراحی مینیمال و جذاب.",
-          tags: ["Landing", "Branding"],
+          title: "فروشگاه اینترنتی Taha Wear",
+          description:
+            "طراحی فروشگاه اینترنتی پوشاک همراه با دسته‌بندی محصولات، منوی اختصاصی و وبلاگ با رابط کاربری جذاب و واکنش‌گرا.",
+          tags: ["React", "Tailwind CSS", "Responsive Design", "JavaScript"],
+          image: "/wear-ov.png",
+          href: "https://taha-wear-co.vercel.app/",
+          repo: "https://github.com/TahaSrn/taha-wear-co",
         },
         {
-          title: "پروژه نمونه چهار",
-          description: "وب‌سایت شخصی با طراحی تاریک و جلوه‌های بصری ظریف.",
-          tags: ["Portfolio", "Dark UI"],
+          title: "پلتفرم آگهی محصولات آگهینو",
+          description:
+            "توسعه پلتفرم ثبت و مشاهده آگهی مشابه دیوار با امکان انتشار آگهی محصولات و جستجو در میان آگهی‌ها.",
+          tags: ["React", "Tailwind CSS", "Responsive Design", "JavaScript"],
+          image: "/agahino-ov.png",
+          href: "https://agahino.vercel.app/",
+          repo: "https://github.com/TahaSrn/agahino",
         },
         {
-          title: "پروژه نمونه پنج",
-          description: "رابط کاربری یک ابزار آنلاین با تمرکز بر سادگی و سرعت.",
-          tags: ["Web App", "UX"],
+          title: "داشبورد مدیریت هتل The Wild Oasis",
+          description:
+            "پیاده‌سازی پنل مدیریت هتل برای کنترل کابین‌ها، رزروها و کارکنان با رابط کاربری منظم و کاربردی.",
+          tags: ["React", "Tailwind CSS", "Responsive Design", "JavaScript"],
+          image: "/wild-ov.jpg",
+          href: "https://the-wild-oasis-one-nu.vercel.app/",
+          repo: "https://github.com/TahaSrn/the-wild-oasis",
         },
         {
-          title: "پروژه نمونه شش",
-          description: "صفحه معرفی سرویس با ساختار تبدیل‌محور و طراحی مدرن.",
-          tags: ["Marketing", "Design"],
+          title: "فست‌فود آنلاین React Pizza Co",
+          description:
+            "طراحی وب‌سایت سفارش آنلاین پیتزا با امکان مشاهده منو و ثبت سفارش در محیطی ساده و واکنش‌گرا.",
+          tags: ["React", "Tailwind CSS", "Responsive Design", "JavaScript"],
+          image: "/pizza-ov.jpg",
+          href: "https://react-pizza-co-bay.vercel.app/",
+          repo: "https://github.com/TahaSrn/React-pizza-co",
         },
       ],
     },
@@ -218,7 +249,10 @@ export const content = {
       socials: [
         { label: "تلگرام", href: "https://t.me/taha_tnt" },
         { label: "گیت‌هاب", href: "https://github.com/TahaSrn" },
-        { label: "لینکدین", href: "https://www.linkedin.com/in/tahaahmadi0403/" },
+        {
+          label: "لینکدین",
+          href: "https://www.linkedin.com/in/tahaahmadi0403/",
+        },
       ],
     },
   },
@@ -275,21 +309,29 @@ export const content = {
       featured: [
         {
           title: "Sunami Taekwondo",
-          description: "A modern website for Sunami Taekwondo Club with a responsive interface and smooth user experience.",
+          description:
+            "A modern, responsive website for Sunami Taekwondo Club, showcasing the academy and its training programs.",
           tags: ["Next.js", "Tailwind CSS", "Responsive Design", "TypeScript"],
           image: "/sunami-ov.png",
           href: "https://tsunami-front.vercel.app/",
           repo: "https://github.com/TahaSrn/tsunami-front",
         },
         {
-          title: "Sample Project Two",
-          description: "A management dashboard with a clean interface and smooth performance.",
-          tags: ["React", "Dashboard"],
+          title: "Dadeh Negar Eghtesad",
+          description:
+            "A product showcase and e-commerce website focused on professional product presentation and a smooth browsing experience.",
+          tags: ["Next.js", "Tailwind CSS", "Responsive Design", "TypeScript"],
+          image: "/dadeh-ov.png",
+          href: "https://staging.dadehnegar.daraei.vip/",
         },
         {
-          title: "Sample Project Three",
-          description: "A product landing page with a minimal and captivating design.",
-          tags: ["Landing", "Branding"],
+          title: "Taha Wear E-commerce",
+          description:
+            "An online clothing store featuring product categories, custom navigation, and a dedicated blog with a modern interface.",
+          tags: ["React", "Tailwind CSS", "Responsive Design", "JavaScript"],
+          image: "/wear-ov.png",
+          href: "https://taha-wear-co.vercel.app/",
+          repo: "https://github.com/TahaSrn/taha-wear-co",
         },
       ],
       ctaTitle: "Let's build something remarkable",
@@ -343,17 +385,20 @@ export const content = {
         {
           year: "2024",
           title: "The Beginning",
-          description: "Started seriously learning web development and building my first projects.",
+          description:
+            "Started seriously learning web development and building my first projects.",
         },
         {
           year: "2025",
           title: "Growth & Experience",
-          description: "Worked on diverse projects and deepened my front-end expertise.",
+          description:
+            "Worked on diverse projects and deepened my front-end expertise.",
         },
         {
           year: "2026",
           title: "Focus on Quality",
-          description: "Crafting polished digital experiences with higher standards.",
+          description:
+            "Crafting polished digital experiences with higher standards.",
         },
       ],
       valuesTitle: "What I Value",
@@ -368,7 +413,8 @@ export const content = {
         },
         {
           title: "Simplicity & Clarity",
-          description: "The best solutions are usually the simplest and clearest ones.",
+          description:
+            "The best solutions are usually the simplest and clearest ones.",
         },
       ],
     },
@@ -380,36 +426,56 @@ export const content = {
       items: [
         {
           title: "Sunami Taekwondo",
-          description: "A modern website for Sunami Taekwondo Club with a responsive interface and smooth user experience.",
+          description:
+            "A modern, responsive website for Sunami Taekwondo Club, showcasing the academy and its training programs.",
           tags: ["Next.js", "Tailwind CSS", "Responsive Design", "TypeScript"],
           image: "/sunami-ov.png",
           href: "https://tsunami-front.vercel.app/",
           repo: "https://github.com/TahaSrn/tsunami-front",
         },
         {
-          title: "Sample Project Two",
-          description: "A management dashboard with a clean interface and smooth performance.",
-          tags: ["React", "Dashboard"],
+          title: "Dadeh Negar Eghtesad",
+          description:
+            "A product showcase and e-commerce website focused on professional product presentation and a smooth browsing experience.",
+          tags: ["Next.js", "Tailwind CSS", "Responsive Design", "TypeScript"],
+          image: "/dadeh-ov.png",
+          href: "https://staging.dadehnegar.daraei.vip/",
         },
         {
-          title: "Sample Project Three",
-          description: "A product landing page with a minimal and captivating design.",
-          tags: ["Landing", "Branding"],
+          title: "Taha Wear E-commerce",
+          description:
+            "An online clothing store featuring product categories, custom navigation, and a dedicated blog with a modern interface.",
+          tags: ["React", "Tailwind CSS", "Responsive Design", "JavaScript"],
+          image: "/wear-ov.png",
+          href: "https://taha-wear-co.vercel.app/",
+          repo: "https://github.com/TahaSrn/taha-wear-co",
         },
         {
-          title: "Sample Project Four",
-          description: "A personal website with a dark design and subtle visual touches.",
-          tags: ["Portfolio", "Dark UI"],
+          title: "Agahino Classified Ads Platform",
+          description:
+            "A classified ads platform inspired by Divar, allowing users to publish and browse product listings.",
+          tags: ["React", "Tailwind CSS", "Responsive Design", "JavaScript"],
+          image: "/agahino-ov.png",
+          href: "https://agahino.vercel.app/",
+          repo: "https://github.com/TahaSrn/agahino",
         },
         {
-          title: "Sample Project Five",
-          description: "An online tool interface focused on simplicity and speed.",
-          tags: ["Web App", "UX"],
+          title: "The Wild Oasis – Hotel Dashboard",
+          description:
+            "A hotel management dashboard for managing cabins, reservations, and staff through an organized interface.",
+          tags: ["React", "Tailwind CSS", "Responsive Design", "JavaScript"],
+          image: "/wild-ov.jpg",
+          href: "https://the-wild-oasis-one-nu.vercel.app/",
+          repo: "https://github.com/TahaSrn/the-wild-oasis",
         },
         {
-          title: "Sample Project Six",
-          description: "A service landing page with a conversion-focused structure and modern design.",
-          tags: ["Marketing", "Design"],
+          title: "React Pizza Co. – Online Ordering",
+          description:
+            "An online pizza ordering website featuring an interactive menu and a simple, responsive ordering experience.",
+          tags: ["React", "Tailwind CSS", "Responsive Design", "JavaScript"],
+          image: "/pizza-ov.jpg",
+          href: "https://react-pizza-co-bay.vercel.app/",
+          repo: "https://github.com/TahaSrn/React-pizza-co",
         },
       ],
     },
@@ -439,7 +505,10 @@ export const content = {
       socials: [
         { label: "Telegram", href: "https://t.me/taha_tnt" },
         { label: "GitHub", href: "https://github.com/TahaSrn" },
-        { label: "LinkedIn", href: "https://www.linkedin.com/in/tahaahmadi0403/" },
+        {
+          label: "LinkedIn",
+          href: "https://www.linkedin.com/in/tahaahmadi0403/",
+        },
       ],
     },
   },

@@ -9,8 +9,13 @@
   --text: #eaf1f8;
   --muted: #9aa9ba;
   --accent: #7ee6c6;
-  --accent-2: #f2c27f;
+  --accent-2: #e6cf9f;
   --accent-glow: rgba(126, 230, 198, 0.18);
+  --gold: #e6cf9f;
+  --gold-strong: #f5e3bd;
+  --gold-soft: rgba(230, 207, 159, 0.14);
+  --gold-line: rgba(230, 207, 159, 0.45);
+  --gold-glow: rgba(230, 207, 159, 0.28);
   --on-accent: #0b1412;
   --surface-top: rgba(24, 34, 45, 0.95);
   --surface-bottom: rgba(18, 26, 35, 0.95);
@@ -45,8 +50,13 @@
   --text: #0c1f1b;
   --muted: #2f4741;
   --accent: #056148;
-  --accent-2: #8c5716;
+  --accent-2: #9d7b3f;
   --accent-glow: rgba(5, 97, 72, 0.16);
+  --gold: #9d7b3f;
+  --gold-strong: #7c5f29;
+  --gold-soft: rgba(157, 123, 63, 0.14);
+  --gold-line: rgba(157, 123, 63, 0.45);
+  --gold-glow: rgba(157, 123, 63, 0.24);
   --on-accent: #ffffff;
   --surface-top: rgba(222, 231, 226, 0.96);
   --surface-bottom: rgba(211, 222, 216, 0.98);
@@ -138,7 +148,7 @@ a {
 }
 
 .eyebrow {
-  color: var(--accent);
+  color: var(--gold-strong);
   font-family: var(--font-vazirmatn), var(--font-outfit), sans-serif;
   font-size: 0.95rem;
   font-weight: 700;
@@ -206,7 +216,7 @@ html[dir="ltr"] .eyebrow {
     transparent 0deg,
     transparent 205deg,
     rgba(126, 230, 198, 0.95) 275deg,
-    rgba(242, 194, 127, 0.4) 310deg,
+    var(--gold) 310deg,
     transparent 360deg
   );
   -webkit-mask:
@@ -222,8 +232,10 @@ html[dir="ltr"] .eyebrow {
 
 .card-surface:hover {
   transform: translateY(-6px) scale(1.025);
-  border-color: rgba(126, 230, 198, 0.18);
-  box-shadow: 0 26px 70px var(--shadow-strong);
+  border-color: var(--gold-line);
+  box-shadow:
+    0 26px 70px var(--shadow-strong),
+    0 0 34px var(--gold-soft);
 }
 
 .card-surface:hover::before {
@@ -327,7 +339,9 @@ html[dir="ltr"] .eyebrow {
 
 .btn-primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 30px rgba(126, 230, 198, 0.25);
+  box-shadow:
+    0 10px 30px rgba(126, 230, 198, 0.25),
+    0 0 24px var(--gold-glow);
   background: #96ecd2;
 }
 
@@ -446,7 +460,7 @@ html[dir="ltr"] .eyebrow {
 .divider-line {
   width: 100%;
   height: 1px;
-  background: linear-gradient(90deg, transparent, var(--line-light), transparent);
+  background: linear-gradient(90deg, transparent, var(--gold-line), var(--line-light), transparent);
 }
 
 .social-link[data-social="telegram"]:hover {
@@ -498,8 +512,9 @@ html[dir="ltr"] .eyebrow {
   background: linear-gradient(
     90deg,
     transparent 0%,
-    rgba(126, 230, 198, 0.5) 35%,
-    rgba(242, 194, 127, 0.3) 65%,
+    color-mix(in srgb, var(--gold) 65%, transparent) 28%,
+    color-mix(in srgb, var(--accent) 50%, transparent) 52%,
+    color-mix(in srgb, var(--gold) 65%, transparent) 76%,
     transparent 100%
   );
   pointer-events: none;
@@ -558,9 +573,9 @@ html[dir="ltr"] .eyebrow {
   transform-origin: center;
   background:
     radial-gradient(ellipse at 28% 18%, rgba(255, 255, 255, 0.48), rgba(255, 255, 255, 0) 52%),
-    radial-gradient(circle at 78% 88%, rgba(137, 221, 255, 0.24), transparent 55%),
+    radial-gradient(circle at 78% 88%, var(--gold-soft), transparent 55%),
     linear-gradient(180deg, rgba(126, 230, 198, 0.28), rgba(126, 230, 198, 0.1));
-  border: 1px solid rgba(224, 255, 247, 0.55);
+  border: 1px solid color-mix(in srgb, var(--gold) 35%, rgba(224, 255, 247, 0.55));
   backdrop-filter: blur(6px) saturate(1.25);
   -webkit-backdrop-filter: blur(6px) saturate(1.25);
   box-shadow:
@@ -591,7 +606,7 @@ html[dir="ltr"] .eyebrow {
   width: 6px;
   height: 6px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.55);
+  background: var(--gold-strong);
   filter: blur(0.5px);
   pointer-events: none;
 }
@@ -709,10 +724,10 @@ html[dir="ltr"] .eyebrow {
     radial-gradient(ellipse at 30% 18%, rgba(255, 255, 255, 0.75), rgba(255, 255, 255, 0) 55%),
     radial-gradient(circle at 78% 85%, rgba(137, 221, 255, 0.35), transparent 60%),
     linear-gradient(180deg, #a6f0d9 0%, #7ee6c6 100%);
-  border: 1px solid rgba(240, 255, 250, 0.65);
+  border: 1px solid color-mix(in srgb, var(--gold) 40%, rgba(240, 255, 250, 0.65));
   box-shadow:
     inset 0 1px 2px rgba(255, 255, 255, 0.75),
-    inset 0 -2px 6px rgba(126, 230, 198, 0.3),
+    inset 0 -2px 6px var(--gold-glow),
     0 0 18px rgba(126, 230, 198, 0.35),
     0 4px 12px rgba(0, 0, 0, 0.2);
   transition: inset-inline-start 0.55s cubic-bezier(0.25, 1.12, 0.35, 1);
@@ -832,7 +847,7 @@ html[dir="ltr"] .eyebrow {
     115deg,
     transparent 25%,
     rgba(255, 255, 255, 0.08) 45%,
-    rgba(126, 230, 198, 0.1) 50%,
+    var(--gold-soft) 50%,
     transparent 70%
   );
   transform: translateX(-120%);
@@ -926,8 +941,8 @@ html[dir="ltr"] .eyebrow {
 }
 
 .theme-toggle:hover {
-  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
-  box-shadow: 0 0 18px var(--accent-glow);
+  border-color: var(--gold-line);
+  box-shadow: 0 0 18px var(--gold-glow);
 }
 
 [data-theme="light"] footer {
@@ -936,7 +951,9 @@ html[dir="ltr"] .eyebrow {
 
 [data-theme="light"] .btn-primary:hover {
   background: #044b37;
-  box-shadow: 0 10px 30px rgba(5, 97, 72, 0.28);
+  box-shadow:
+    0 10px 30px rgba(5, 97, 72, 0.28),
+    0 0 24px var(--gold-glow);
 }
 
 [data-theme="light"] .glass-nav-active {
