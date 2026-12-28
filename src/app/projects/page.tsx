@@ -31,7 +31,7 @@ export default function Projects() {
 
       <section className="relative pt-8 pb-16 sm:pt-10 sm:pb-24">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
-          <div className="grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-3 lg:gap-7">
+          <div className="grid gap-7 md:grid-cols-2 lg:grid-cols-3">
             {p.items.map((project, index) => (
               <ProjectCard
                 key={project.title}
