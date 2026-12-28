@@ -9,6 +9,52 @@ import { useLanguage } from "./LanguageProvider";
 const useIsomorphicLayoutEffect =
   typeof window !== "undefined" ? useLayoutEffect : useEffect;
 
+function NavIcon({ href }: { href: string }) {
+  const props = {
+    viewBox: "0 0 24 24",
+    fill: "none",
+    stroke: "currentColor",
+    strokeWidth: 1.8,
+    strokeLinecap: "round" as const,
+    strokeLinejoin: "round" as const,
+    className: "h-5 w-5 shrink-0",
+  };
+
+  if (href === "/") {
+    return (
+      <svg {...props}>
+        <path d="m3 10 9-7 9 7" />
+        <path d="M5 9v11h14V9" />
+        <path d="M9 20v-6h6v6" />
+      </svg>
+    );
+  }
+  if (href === "/about") {
+    return (
+      <svg {...props}>
+        <circle cx="12" cy="8" r="4" />
+        <path d="M4 20a8 8 0 0 1 16 0" />
+      </svg>
+    );
+  }
+  if (href === "/projects") {
+    return (
+      <svg {...props}>
+        <rect x="3" y="3" width="7" height="7" rx="1.5" />
+        <rect x="14" y="3" width="7" height="7" rx="1.5" />
+        <rect x="3" y="14" width="7" height="7" rx="1.5" />
+        <rect x="14" y="14" width="7" height="7" rx="1.5" />
+      </svg>
+    );
+  }
+  return (
+    <svg {...props}>
+      <rect x="2" y="4" width="20" height="16" rx="2" />
+      <path d="m22 7-10 6L2 7" />
+    </svg>
+  );
+}
+
 export function Header() {
   const { lang, setLang, t } = useLanguage();
   const pathname = usePathname();
@@ -17,8 +63,10 @@ export function Header() {
   const [measured, setMeasured] = useState(false);
   const [nudge, setNudge] = useState({ x: 0, y: 0, rot: 0 });
   const [jellyKey, setJellyKey] = useState(0);
+  const [langWobble, setLangWobble] = useState(false);
   const navRef = useRef<HTMLElement>(null);
   const prevPath = useRef(pathname);
+  const prevLang = useRef(lang);
 
   const activeIndex = Math.max(
     0,
@@ -63,6 +111,14 @@ export function Header() {
     return () => clearTimeout(timer);
   }, [pathname]);
 
+  useEffect(() => {
+    if (prevLang.current === lang) return;
+    prevLang.current = lang;
+    setLangWobble(true);
+    const timer = setTimeout(() => setLangWobble(false), 1150);
+    return () => clearTimeout(timer);
+  }, [lang]);
+
   const handleNavMouseMove = (event: React.MouseEvent<HTMLElement>) => {
     const rect = event.currentTarget.getBoundingClientRect();
     const bubbleCenter = bubble.left + bubble.width / 2;
@@ -80,8 +136,23 @@ export function Header() {
           <span className="absolute -top-16 end-[15%] h-40 w-40 rounded-full bg-accent/[0.09] blur-3xl" />
           <span className="absolute -top-20 start-[25%] h-36 w-36 rounded-full bg-accent-2/[0.07] blur-3xl" />
         </div>
-        <div className="relative mx-auto flex h-24 max-w-6xl items-center justify-between px-5 sm:px-8">
-          <Link href="/" className="flex items-center group" onClick={() => setOpen(false)}>
+        <div className="relative mx-auto flex h-[68px] max-w-6xl items-center justify-between px-5 sm:px-8 lg:h-24">
+          <Link
+            href="/"
+            className="absolute left-1/2 -translate-x-1/2 lg:hidden"
+            onClick={() => setOpen(false)}
+          >
+            <Image
+              src="/mlogo-taha.png"
+              alt={t.name}
+              width={60}
+              height={40}
+              priority
+              className="h-11 w-auto sm:h-14 object-contain"
+            />
+          </Link>
+
+          <Link href="/" className="hidden items-center group lg:flex" onClick={() => setOpen(false)}>
             <Image
               src="/logo-taha.png"
               alt={t.name}
@@ -96,7 +167,7 @@ export function Header() {
             ref={navRef}
             onMouseMove={handleNavMouseMove}
             onMouseLeave={() => setNudge({ x: 0, y: 0, rot: 0 })}
-            className="nav-dock hidden md:flex items-center gap-1"
+            className="nav-dock hidden lg:flex items-center gap-1"
           >
             <span
               className={`nav-bubble-track ${measured ? "is-ready" : ""}`}
@@ -132,14 +203,16 @@ export function Header() {
             })}
           </nav>
 
-          <div className="flex items-center gap-3">
-            <div className="glass-pill relative grid grid-cols-2 items-center rounded-full p-1 w-[152px]">
+          <div className="contents lg:flex lg:items-center lg:gap-3">
+            <div className="glass-pill lang-bubble relative grid h-9 w-[96px] grid-cols-2 items-center rounded-full p-[3px] sm:h-10 sm:w-[132px] lg:h-11 lg:w-[152px]">
               <span
-                className={`glass-lang-thumb ${lang === "en" ? "is-en" : ""}`}
+                className={`glass-lang-thumb ${lang === "en" ? "is-en" : ""} ${
+                  langWobble ? "is-wobbling" : ""
+                }`}
               />
               <button
                 onClick={() => setLang("fa")}
-                className={`relative z-10 py-2 text-center text-[13px] font-semibold transition-colors duration-300 ${
+                className={`lang-fa relative z-10 h-full text-center text-[11px] font-semibold transition-colors duration-300 sm:text-xs lg:text-[13px] ${
                   lang === "fa" ? "text-[#0b1412]" : "text-muted hover:text-text"
                 }`}
               >
@@ -147,7 +220,7 @@ export function Header() {
               </button>
               <button
                 onClick={() => setLang("en")}
-                className={`relative z-10 py-2 text-center text-[13px] font-semibold transition-colors duration-300 ${
+                className={`relative z-10 h-full text-center text-[11px] font-semibold transition-colors duration-300 sm:text-xs lg:text-[13px] ${
                   lang === "en" ? "text-[#0b1412]" : "text-muted hover:text-text"
                 }`}
               >
@@ -157,7 +230,7 @@ export function Header() {
 
             <button
               onClick={() => setOpen((v) => !v)}
-              className={`md:hidden glass-pill relative flex h-11 w-11 items-center justify-center rounded-xl text-text transition-all duration-300 ${
+              className={`lg:hidden glass-pill relative flex h-9 w-9 items-center justify-center rounded-xl text-text transition-all duration-300 sm:h-10 sm:w-10 ${
                 open ? "border-accent/40 text-accent shadow-[0_0_24px_rgba(126,230,198,0.18)]" : ""
               }`}
               aria-label="Menu"
@@ -186,7 +259,7 @@ export function Header() {
       </header>
 
       <div
-        className={`mobile-glass-menu md:hidden ${open ? "is-open" : ""}`}
+        className={`mobile-glass-menu lg:hidden ${open ? "is-open" : ""}`}
         aria-hidden={!open}
       >
         <div className="mobile-glass-backdrop" onClick={() => setOpen(false)} />
@@ -195,7 +268,7 @@ export function Header() {
           <div className="mobile-glass-orb h-64 w-64 bg-accent/25 top-[-60px] end-[-60px]" />
           <div className="mobile-glass-orb h-56 w-56 bg-accent-2/20 bottom-[8%] start-[-60px]" />
 
-          <div className="relative flex h-full flex-col px-6 pt-28 pb-10 overflow-y-auto">
+          <div className="relative flex h-full flex-col px-6 pt-20 pb-10 overflow-y-auto">
             <div className="mobile-glass-link" style={{ "--i": 0 } as React.CSSProperties}>
               <p className="text-accent text-xl font-bold mb-1">{t.name}</p>
               <p className="text-muted text-sm">{t.role}</p>
@@ -218,8 +291,8 @@ export function Header() {
                         : "bg-white/[0.05] border-white/[0.09] text-text hover:bg-white/[0.09] hover:border-accent/30"
                     }`}
                   >
-                    <span className="font-display text-xs text-accent/60 font-semibold">
-                      0{index + 1}
+                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-white/[0.08] bg-white/[0.06]">
+                      <NavIcon href={item.href} />
                     </span>
                     <span className="text-lg font-semibold flex-1">{item.label}</span>
                     <svg
@@ -242,14 +315,6 @@ export function Header() {
                 );
               })}
             </nav>
-
-            <div className="mobile-glass-footer mt-auto pt-10 flex flex-col gap-4">
-              <div className="glass-pill rounded-2xl p-5 flex items-center justify-between">
-                <span className="text-xs text-muted">{t.home.badge}</span>
-                <span className="h-2 w-2 rounded-full bg-accent shadow-[0_0_0_6px_rgba(126,230,198,0.12)]" />
-              </div>
-              <p className="text-center text-xs text-muted/70">{t.footer.tagline}</p>
-            </div>
           </div>
         </div>
       </div>

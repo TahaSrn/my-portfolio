@@ -112,7 +112,7 @@ export function Footer() {
             </span>
 
             <a
-              href="mailto:hello@tahaahmadi.com"
+              href={`mailto:${t.footer.email}`}
               className="inline-flex items-center gap-2 hover:text-text transition-colors duration-200"
             >
               <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-white/[0.08] bg-white/[0.04] text-accent/85">
@@ -121,7 +121,7 @@ export function Footer() {
                   <rect x="2" y="4" width="20" height="16" rx="2" />
                 </svg>
               </span>
-              <span dir="ltr">hello@tahaahmadi.com</span>
+              <span dir="ltr">{t.footer.email}</span>
             </a>
           </div>
         </div>
@@ -130,9 +130,7 @@ export function Footer() {
 
         <div className="flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-muted">
           <p>{t.footer.tagline}</p>
-          <p>
-            {t.footer.madeWith} · © 2026 {t.name}. {t.footer.rights}
-          </p>
+          <p>© 2026 {t.name}</p>
         </div>
       </div>
     </footer>
