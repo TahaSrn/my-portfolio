@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { useLanguage } from "./LanguageProvider";
+import { ThemeToggle } from "./ThemeToggle";
 
 const useIsomorphicLayoutEffect =
   typeof window !== "undefined" ? useLayoutEffect : useEffect;
@@ -204,6 +205,8 @@ export function Header() {
           </nav>
 
           <div className="contents lg:flex lg:items-center lg:gap-3">
+            <ThemeToggle className="hidden h-11 w-11 lg:flex" />
+
             <div className="glass-pill lang-bubble relative grid h-9 w-[96px] grid-cols-2 items-center rounded-full p-[3px] sm:h-10 sm:w-[132px] lg:h-11 lg:w-[152px]">
               <span
                 className={`glass-lang-thumb ${lang === "en" ? "is-en" : ""} ${
@@ -228,32 +231,35 @@ export function Header() {
               </button>
             </div>
 
-            <button
-              onClick={() => setOpen((v) => !v)}
-              className={`lg:hidden glass-pill relative flex h-9 w-9 items-center justify-center rounded-xl text-text transition-all duration-300 sm:h-10 sm:w-10 ${
-                open ? "border-accent/40 text-accent shadow-[0_0_24px_rgba(126,230,198,0.18)]" : ""
-              }`}
-              aria-label="Menu"
-              aria-expanded={open}
-            >
-              <span className="flex flex-col items-center justify-center gap-[5px]">
-                <span
-                  className={`block h-0.5 w-5 rounded-full bg-current transition-all duration-300 ease-out ${
-                    open ? "translate-y-[7px] rotate-45" : ""
-                  }`}
-                />
-                <span
-                  className={`block h-0.5 w-5 rounded-full bg-current transition-all duration-200 ${
-                    open ? "scale-x-0 opacity-0" : ""
-                  }`}
-                />
-                <span
-                  className={`block h-0.5 w-5 rounded-full bg-current transition-all duration-300 ease-out ${
-                    open ? "-translate-y-[7px] -rotate-45" : ""
-                  }`}
-                />
-              </span>
-            </button>
+            <div className="flex items-center gap-1.5 lg:hidden">
+              <ThemeToggle className="h-9 w-9 shrink-0 rounded-xl sm:h-10 sm:w-10" />
+              <button
+                onClick={() => setOpen((v) => !v)}
+                className={`glass-pill relative flex h-9 w-9 items-center justify-center rounded-xl text-text transition-all duration-300 sm:h-10 sm:w-10 ${
+                  open ? "border-accent/40 text-accent shadow-[0_0_24px_rgba(126,230,198,0.18)]" : ""
+                }`}
+                aria-label="Menu"
+                aria-expanded={open}
+              >
+                <span className="flex flex-col items-center justify-center gap-[5px]">
+                  <span
+                    className={`block h-0.5 w-5 rounded-full bg-current transition-all duration-300 ease-out ${
+                      open ? "translate-y-[7px] rotate-45" : ""
+                    }`}
+                  />
+                  <span
+                    className={`block h-0.5 w-5 rounded-full bg-current transition-all duration-200 ${
+                      open ? "scale-x-0 opacity-0" : ""
+                    }`}
+                  />
+                  <span
+                    className={`block h-0.5 w-5 rounded-full bg-current transition-all duration-300 ease-out ${
+                      open ? "-translate-y-[7px] -rotate-45" : ""
+                    }`}
+                  />
+                </span>
+              </button>
+            </div>
           </div>
         </div>
       </header>
@@ -269,9 +275,15 @@ export function Header() {
           <div className="mobile-glass-orb h-56 w-56 bg-accent-2/20 bottom-[8%] start-[-60px]" />
 
           <div className="relative flex h-full flex-col px-6 pt-20 pb-10 overflow-y-auto">
-            <div className="mobile-glass-link" style={{ "--i": 0 } as React.CSSProperties}>
-              <p className="text-accent text-xl font-bold mb-1">{t.name}</p>
-              <p className="text-muted text-sm">{t.role}</p>
+            <div
+              className="mobile-glass-link flex items-center justify-between gap-4"
+              style={{ "--i": 0 } as React.CSSProperties}
+            >
+              <div>
+                <p className="text-accent text-xl font-bold mb-1">{t.name}</p>
+                <p className="text-muted text-sm">{t.role}</p>
+              </div>
+              <ThemeToggle className="h-10 w-10 shrink-0 rounded-2xl" />
             </div>
 
             <div className="divider-line my-7" />

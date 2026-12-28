@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Vazirmatn, Outfit } from "next/font/google";
 import "./globals.css";
 import { LanguageProvider } from "@/components/LanguageProvider";
+import { ThemeProvider } from "@/components/ThemeProvider";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { CodeRain } from "@/components/CodeRain";
@@ -30,21 +31,24 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang="fa"
       dir="rtl"
+      data-theme="dark"
       className={`${vazirmatn.variable} ${outfit.variable} h-full`}
     >
       <body className="min-h-full flex flex-col bg-bg text-text antialiased">
-        <LanguageProvider>
-          <ScrollReveal />
-          <div className="relative min-h-screen flex flex-col overflow-x-hidden">
-            <div className="page-grid fixed inset-0 pointer-events-none opacity-60" />
-            <CodeRain />
-            <div className="glow-orb fixed top-[-120px] right-[-80px] h-[320px] w-[320px] bg-accent/10" />
-            <div className="glow-orb fixed bottom-[10%] left-[-100px] h-[280px] w-[280px] bg-accent-2/10" />
-            <Header />
-            <main className="relative flex-1 pt-24">{children}</main>
-            <Footer />
-          </div>
-        </LanguageProvider>
+        <ThemeProvider>
+          <LanguageProvider>
+            <ScrollReveal />
+            <div className="relative min-h-screen flex flex-col overflow-x-hidden">
+              <div className="page-grid fixed inset-0 pointer-events-none opacity-60" />
+              <CodeRain />
+              <div className="glow-orb fixed top-[-120px] right-[-80px] h-[320px] w-[320px] bg-accent/10" />
+              <div className="glow-orb fixed bottom-[10%] left-[-100px] h-[280px] w-[280px] bg-accent-2/10" />
+              <Header />
+              <main className="relative flex-1 pt-24">{children}</main>
+              <Footer />
+            </div>
+          </LanguageProvider>
+        </ThemeProvider>
       </body>
     </html>
   );
