@@ -183,10 +183,15 @@ export default function Home() {
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <div
             data-reveal
-            className="reveal relative overflow-hidden rounded-[32px] border border-accent-2/25 bg-gradient-to-br from-[#16212d] via-[#121a23] to-[#111a1a] p-10 sm:p-14 lg:p-16 shadow-[0_0_60px_var(--gold-soft)]"
+            className="reveal relative overflow-hidden rounded-[32px] border border-accent-2/25 p-10 sm:p-14 lg:p-16 shadow-[0_0_60px_var(--gold-soft)]"
+            style={{
+              backgroundImage:
+                "linear-gradient(rgba(11, 17, 23, 0.74), rgba(11, 17, 23, 0.84)), url('/banner.png')",
+              backgroundSize: "cover",
+              backgroundPosition: "center",
+            }}
           >
-            <div className="absolute top-0 right-0 h-64 w-64 rounded-full bg-accent-2/20 blur-3xl" />
-            <div className="absolute bottom-0 left-0 h-48 w-48 rounded-full bg-accent/10 blur-3xl" />
+            <div className="absolute top-0 right-0 h-64 w-64 rounded-full bg-accent-2/10 blur-3xl" />
             <div className="relative max-w-2xl">
               <p className="eyebrow">{t.contact.pageLabel}</p>
               <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-text leading-tight mb-5">

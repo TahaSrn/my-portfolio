@@ -20,10 +20,35 @@ const outfit = Outfit({
   display: "swap",
 });
 
+const baseUrl =
+  process.env.NEXT_PUBLIC_SITE_URL ??
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL
+    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+    : process.env.VERCEL_URL
+      ? `https://${process.env.VERCEL_URL}`
+      : "http://localhost:3000");
+
+const siteTitle = "طاها احمدی | Taha Ahmadi";
+const siteDescription =
+  "پورتفولیو شخصی طاها احمدی - طراح و توسعه‌دهنده وب / Personal portfolio of Taha Ahmadi - Web Designer & Developer";
+
 export const metadata: Metadata = {
-  title: "طاها احمدی | Taha Ahmadi",
-  description:
-    "پورتفولیو شخصی طاها احمدی - طراح و توسعه‌دهنده وب / Personal portfolio of Taha Ahmadi - Web Designer & Developer",
+  metadataBase: new URL(baseUrl),
+  title: siteTitle,
+  description: siteDescription,
+  openGraph: {
+    type: "website",
+    locale: "fa_IR",
+    alternateLocale: "en_US",
+    siteName: siteTitle,
+    title: siteTitle,
+    description: siteDescription,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: siteTitle,
+    description: siteDescription,
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
