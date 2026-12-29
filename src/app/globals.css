@@ -13,9 +13,9 @@
   --gold: #e8d2a2;
   --gold-strong: #f9edcd;
   --gold-deep: #c2a05c;
-  --gold-soft: rgba(232, 210, 162, 0.15);
+  --gold-soft: rgba(232, 210, 162, 0.2);
   --gold-line: rgba(232, 210, 162, 0.5);
-  --gold-glow: rgba(232, 210, 162, 0.32);
+  --gold-glow: rgba(232, 210, 162, 0.42);
   --gold-gradient: linear-gradient(
     135deg,
     #fcf3dd 0%,
@@ -71,9 +71,9 @@
   --gold: #8f6d34;
   --gold-strong: #6b501e;
   --gold-deep: #57400f;
-  --gold-soft: rgba(143, 109, 52, 0.16);
+  --gold-soft: rgba(143, 109, 52, 0.22);
   --gold-line: rgba(143, 109, 52, 0.52);
-  --gold-glow: rgba(143, 109, 52, 0.3);
+  --gold-glow: rgba(143, 109, 52, 0.4);
   --gold-gradient: linear-gradient(
     135deg,
     #b78f45 0%,
@@ -1338,4 +1338,93 @@ html[dir="ltr"] .eyebrow {
 [data-theme="light"] [style*="#F7DF1E"] {
   --tag-color: #a67c00 !important;
   --skill-color: #a67c00 !important;
+}
+
+::view-transition-old(root) {
+  animation: themeOldFade 0.6s cubic-bezier(0.4, 0, 0.2, 1) both;
+}
+
+::view-transition-new(root) {
+  animation: themeNewReveal 0.85s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes themeOldFade {
+  from {
+    opacity: 1;
+    filter: blur(0) saturate(1);
+    transform: scale(1);
+  }
+  to {
+    opacity: 0.3;
+    filter: blur(5px) saturate(1.25);
+    transform: scale(0.985);
+  }
+}
+
+@keyframes themeNewReveal {
+  from {
+    clip-path: circle(0px at var(--vt-x) var(--vt-y));
+    filter: blur(8px) saturate(1.45);
+    opacity: 0.9;
+    transform: scale(1.015);
+  }
+  60% {
+    filter: blur(1.5px) saturate(1.15);
+    opacity: 1;
+  }
+  to {
+    clip-path: circle(var(--vt-r) at var(--vt-x) var(--vt-y));
+    filter: blur(0) saturate(1);
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+html[data-theme-transition="css"],
+html[data-theme-transition="css"] *,
+html[data-theme-transition="css"] *::before,
+html[data-theme-transition="css"] *::after {
+  transition:
+    background-color 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    background-image 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    color 0.5s ease,
+    border-color 0.55s ease,
+    box-shadow 0.55s ease !important;
+}
+
+.theme-ripple {
+  position: fixed;
+  z-index: 9999;
+  width: 0;
+  height: 0;
+  border-radius: 999px;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(circle, var(--gold-glow) 0%, transparent 68%);
+  border: 1px solid var(--gold-line);
+  animation: themeRippleExpand 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes themeRippleExpand {
+  from {
+    width: 0;
+    height: 0;
+    opacity: 0.95;
+  }
+  to {
+    width: calc(var(--ripple-r) * 2);
+    height: calc(var(--ripple-r) * 2);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation-duration: 0.01ms;
+  }
+
+  .theme-ripple {
+    display: none;
+  }
 }

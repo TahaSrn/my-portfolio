@@ -9,7 +9,7 @@ export default function Projects() {
 
   return (
     <div>
-      <section className="relative pt-10 pb-10 sm:pt-14 sm:pb-12 border-b border-line/60">
+      <section className="relative pt-6 pb-8 sm:pt-14 sm:pb-12 border-b border-line/60">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <p data-reveal className="reveal eyebrow">{p.pageLabel}</p>
           <h1
@@ -29,7 +29,7 @@ export default function Projects() {
         </div>
       </section>
 
-      <section className="relative pt-8 pb-16 sm:pt-10 sm:pb-24">
+      <section className="relative pt-6 pb-12 sm:pt-10 sm:pb-24">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <div className="grid gap-7 md:grid-cols-2 lg:grid-cols-3">
             {p.items.map((project, index) => (

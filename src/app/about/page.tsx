@@ -11,7 +11,7 @@ export default function About() {
 
   return (
     <div>
-      <section className="relative pt-10 pb-16 sm:pt-14 sm:pb-20 border-b border-line/60 overflow-hidden">
+      <section className="relative pt-6 pb-12 sm:pt-14 sm:pb-20 border-b border-line/60 overflow-hidden">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <p data-reveal className="reveal eyebrow">{a.pageLabel}</p>
           <h1
@@ -22,7 +22,7 @@ export default function About() {
             {a.title}
           </h1>
           <div className="grid gap-8 lg:grid-cols-[1.1fr_0.9fr] items-start">
-            <div data-reveal className="reveal space-y-6 pt-4 sm:pt-8 lg:pt-14">
+            <div data-reveal className="reveal space-y-6 sm:pt-8 lg:pt-14">
               <p className="text-xl sm:text-2xl leading-10 text-text/90">{a.intro}</p>
               <p className="text-lg sm:text-xl leading-9 text-muted">{a.intro2}</p>
             </div>
@@ -50,7 +50,7 @@ export default function About() {
         </div>
       </section>
 
-      <section className="relative py-20 sm:py-24">
+      <section className="relative py-12 sm:py-20 lg:py-24">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <div data-reveal className="reveal max-w-2xl mb-12">
             <p className="eyebrow">{a.skillsTitle}</p>
@@ -110,7 +110,7 @@ export default function About() {
         </div>
       </section>
 
-      <section className="relative py-20 sm:py-24 border-y border-line/60 bg-bg-soft/30 overflow-hidden">
+      <section className="relative py-12 sm:py-20 lg:py-24 border-y border-line/60 bg-bg-soft/30 overflow-hidden">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <div data-reveal className="reveal max-w-2xl mb-14">
             <p className="eyebrow">{a.timelineLabel}</p>
@@ -161,7 +161,7 @@ export default function About() {
         </div>
       </section>
 
-      <section className="relative py-20 sm:py-24">
+      <section className="relative py-12 sm:py-20 lg:py-24">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <div data-reveal className="reveal max-w-2xl mb-14">
             <p className="eyebrow">{a.valuesTitle}</p>

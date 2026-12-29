@@ -57,7 +57,7 @@ export const content = {
           description:
             "طراحی و توسعه وب‌سایت باشگاه تکواندو سونامی برای معرفی مجموعه و دوره‌های آموزشی با رابط کاربری مدرن و طراحی واکنش‌گرا.",
           tags: ["Next.js", "Tailwind CSS", "Responsive Design", "TypeScript"],
-          image: "/sunami-ov.png",
+          image: "/sunami-ov2.png",
           href: "https://www.sunamitkd.ir/",
           repo: "https://github.com/TahaSrn/tsunami-front",
         },
@@ -174,7 +174,7 @@ export const content = {
           description:
             "طراحی و توسعه وب‌سایت باشگاه تکواندو سونامی برای معرفی مجموعه و دوره‌های آموزشی با رابط کاربری مدرن و طراحی واکنش‌گرا.",
           tags: ["Next.js", "Tailwind CSS", "Responsive Design", "TypeScript"],
-          image: "/sunami-ov.png",
+          image: "/sunami-ov2.png",
           href: "https://www.sunamitkd.ir/",
           repo: "https://github.com/TahaSrn/tsunami-front",
         },
@@ -313,7 +313,7 @@ export const content = {
           description:
             "A modern, responsive website for Sunami Taekwondo Club, showcasing the academy and its training programs.",
           tags: ["Next.js", "Tailwind CSS", "Responsive Design", "TypeScript"],
-          image: "/sunami-ov.png",
+          image: "/sunami-ov2.png",
           href: "https://www.sunamitkd.ir/",
           repo: "https://github.com/TahaSrn/tsunami-front",
         },
@@ -431,7 +431,7 @@ export const content = {
           description:
             "A modern, responsive website for Sunami Taekwondo Club, showcasing the academy and its training programs.",
           tags: ["Next.js", "Tailwind CSS", "Responsive Design", "TypeScript"],
-          image: "/sunami-ov.png",
+          image: "/sunami-ov2.png",
           href: "https://www.sunamitkd.ir/",
           repo: "https://github.com/TahaSrn/tsunami-front",
         },

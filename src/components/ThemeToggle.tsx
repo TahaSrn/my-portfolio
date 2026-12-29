@@ -9,7 +9,7 @@ export function ThemeToggle({ className = "" }: { className?: string }) {
   return (
     <button
       type="button"
-      onClick={toggle}
+      onClick={(event) => toggle(event.currentTarget)}
       aria-label={isDark ? "Light mode" : "Dark mode"}
       title={isDark ? "Light mode" : "Dark mode"}
       className={`theme-toggle glass-pill lang-bubble relative flex items-center justify-center rounded-xl text-muted transition-all duration-300 hover:text-accent ${className}`}

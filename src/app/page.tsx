@@ -12,7 +12,7 @@ export default function Home() {
   return (
     <div>
       <section className="relative min-h-[calc(100vh-6rem)] flex items-center">
-        <div className="mx-auto grid max-w-[1280px] w-full gap-12 px-5 sm:px-8 py-16 lg:py-24 lg:grid-cols-[1fr_1fr] items-center">
+        <div className="mx-auto grid max-w-[1280px] w-full gap-8 px-5 sm:px-8 py-6 sm:py-16 lg:py-24 lg:grid-cols-[1fr_1fr] items-center">
           <div className="relative z-10">
             <div
               data-reveal
@@ -99,7 +99,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="relative py-20 sm:py-28">
+      <section className="relative py-12 sm:py-20 lg:py-28">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <div data-reveal className="reveal max-w-2xl mb-14">
             <p className="eyebrow">{h.servicesTitle}</p>
@@ -134,11 +134,11 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="relative py-20 sm:py-28 border-y border-line/60 bg-bg-soft/30">
+      <section className="relative py-12 sm:py-20 lg:py-28 border-y border-line/60 bg-bg-soft/30">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <div
             data-reveal
-            className="reveal flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6 mb-14"
+            className="reveal flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6 mb-10 sm:mb-14"
           >
             <div className="max-w-2xl">
               <p className="eyebrow">{h.featuredTitle}</p>
@@ -179,7 +179,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="relative py-20 sm:py-28">
+      <section className="relative py-12 sm:py-20 lg:py-28">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <div
             data-reveal

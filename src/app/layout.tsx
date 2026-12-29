@@ -42,10 +42,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               <div className="page-grid fixed inset-0 pointer-events-none opacity-60" />
               <CodeRain />
               <div className="glow-orb fixed top-[-120px] right-[-80px] h-[320px] w-[320px] bg-accent/10" />
-              <div className="glow-orb fixed top-[22%] left-[14%] h-[240px] w-[240px] bg-accent-2/[0.09]" />
-              <div className="glow-orb fixed bottom-[10%] left-[-100px] h-[300px] w-[300px] bg-accent-2/[0.16]" />
+              <div className="glow-orb fixed top-[22%] left-[14%] h-[260px] w-[260px] bg-accent-2/[0.15]" />
+              <div className="glow-orb fixed bottom-[10%] left-[-100px] h-[320px] w-[320px] bg-accent-2/[0.22]" />
               <Header />
-              <main className="relative flex-1 pt-24">{children}</main>
+              <main className="relative flex-1 pt-[76px] sm:pt-24">{children}</main>
               <Footer />
             </div>
           </LanguageProvider>
